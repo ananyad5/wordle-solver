@@ -73,13 +73,13 @@ def solve(secret, words):
 def solve_wordler(words):
     possible_words= words.copy()
     guesses= 0 
-    first_guess = "tares"
+    first_guess = "slane"
     while True:
         
         guesses += 1
         if guesses == 1:
             guess = first_guess
-            entropy = 6.16
+            entropy = 10.4
         else:   
 
             guess, entropy = best_guess(possible_words, possible_words)
